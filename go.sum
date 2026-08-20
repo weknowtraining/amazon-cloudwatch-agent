@@ -262,8 +262,6 @@ github.com/amazon-contributing/opentelemetry-collector-contrib/processor/cumulat
 github.com/amazon-contributing/opentelemetry-collector-contrib/processor/cumulativetodeltaprocessor v0.0.0-20260717191209-ee093fbfffbd/go.mod h1:MhLjAHeQxgPyj1yyEAqTFfcU/U9tp4yLWYUV4f+xwYw=
 github.com/amazon-contributing/opentelemetry-collector-contrib/processor/resourcedetectionprocessor v0.0.0-20260717191209-ee093fbfffbd h1:/oMGWY8ISGTzRLpp0i1hMFrdxYAtw3eHh9cg4O+lxrc=
 github.com/amazon-contributing/opentelemetry-collector-contrib/processor/resourcedetectionprocessor v0.0.0-20260717191209-ee093fbfffbd/go.mod h1:BsyajnM+KIXy6wlP7NCfWf8tEFAIIG4RmK2zbb3k8Vo=
-github.com/amazon-contributing/opentelemetry-collector-contrib/receiver/awscontainerinsightreceiver v0.0.0-20260717191209-ee093fbfffbd h1:P4c6CsOXsVmxh/Tskeljgx+xHaXj1Y12SznAbv+HGYE=
-github.com/amazon-contributing/opentelemetry-collector-contrib/receiver/awscontainerinsightreceiver v0.0.0-20260717191209-ee093fbfffbd/go.mod h1:zFCrWSeArOUe0UgX0XUli3ECGUOZ9BKD7AM+kpbaIv8=
 github.com/amazon-contributing/opentelemetry-collector-contrib/receiver/awscontainerinsightskueuereceiver v0.0.0-20260717191209-ee093fbfffbd h1:s1yMTpVBBE5R/jr9kT2iAQabkEfoLkKv480bjnFuI6Q=
 github.com/amazon-contributing/opentelemetry-collector-contrib/receiver/awscontainerinsightskueuereceiver v0.0.0-20260717191209-ee093fbfffbd/go.mod h1:7FA4owN95eAy2RD/7IOC5d1be2P0DyZT7nOQZruwtls=
 github.com/amazon-contributing/opentelemetry-collector-contrib/receiver/awsefareceiver v0.0.0-20260717191209-ee093fbfffbd h1:5/S7YaiaKLFrssGnCI/6YWxeSpJDKjlZoK0C552AR5M=
@@ -1644,6 +1642,8 @@ github.com/vultr/govultr/v2 v2.17.2 h1:gej/rwr91Puc/tgh+j33p/BLR16UrIPnSr+AIwYWZ
 github.com/vultr/govultr/v2 v2.17.2/go.mod h1:ZFOKGWmgjytfyjeyAdhQlSWwTjh2ig+X49cAp50dzXI=
 github.com/wavefronthq/wavefront-sdk-go v0.9.10 h1:L4eiEdHpudHTGwrJaPYaCXSjCYDex8FEKVqaprU2sY0=
 github.com/wavefronthq/wavefront-sdk-go v0.9.10/go.mod h1:ACJVXk0ksPHFkkTkXckqKEJGU3YDoAWjxTESkZlp+IE=
+github.com/weknowtraining/opentelemetry-collector-contrib/receiver/awscontainerinsightreceiver v0.0.0-20260820055219-18f3f3981bdc h1:J7vGwkQWFnlxoOAW8xL/l18WA8C0nRWzXDwdIZSwy7k=
+github.com/weknowtraining/opentelemetry-collector-contrib/receiver/awscontainerinsightreceiver v0.0.0-20260820055219-18f3f3981bdc/go.mod h1:zFCrWSeArOUe0UgX0XUli3ECGUOZ9BKD7AM+kpbaIv8=
 github.com/wvanbergen/kafka v0.0.0-20171203153745-e2edea948ddf h1:TOV5PC6fIWwFOFra9xJfRXZcL2pLhMI8oNuDugNxg9Q=
 github.com/wvanbergen/kafka v0.0.0-20171203153745-e2edea948ddf/go.mod h1:nxx7XRXbR9ykhnC8lXqQyJS0rfvJGxKyKw/sT1YOttg=
 github.com/wvanbergen/kazoo-go v0.0.0-20180202103751-f72d8611297a h1:ILoU84rj4AQ3q6cjQvtb9jBjx4xzR/Riq/zYhmDQiOk=
